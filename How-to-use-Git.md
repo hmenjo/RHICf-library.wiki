@@ -13,3 +13,13 @@
    ````
 ### Development of the code 
 1. 
+
+
+### Useful git commands 
+- delete an empty directory
+    Git does not control the directory. Even the directory was removed in the remote repository, the derectory in your local system is not removed automatically. Execute the following commands for removing such empty directory.  
+    ''''
+    git clean -fd 'directory name' 
+    or 
+    git clean -fd (for removing all empty directories under the current directory) 
+    ''''
