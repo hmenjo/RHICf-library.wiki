@@ -1,5 +1,3 @@
-# How to use the git 
-## First setup in your computer 
+How to use Git
 
-## Development of the code 
-
+ 
