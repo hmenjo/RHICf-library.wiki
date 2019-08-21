@@ -16,6 +16,8 @@
    ````
    git pull 
    ````
+1. Work your codes.   
+   For check the status, use `git status`
 1. Commit your updates into your local repository 
    ````
    git commit -m "comments about your updates"
@@ -28,6 +30,8 @@
 
 
 ### Useful git commands 
+- check 
+  
 - delete an empty directory  
     Git does not control the directory. Even the directory was removed in the remote repository, the derectory in your local system is not removed automatically. Execute the following commands for removing such empty directory.  
     ````
