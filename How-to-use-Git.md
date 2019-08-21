@@ -8,8 +8,8 @@
    git init
    ````
 1. clone the remote repository into the local repository 
-  ````
-  git clone 
-  ````
+   ````
+   git clone https://github.com/hmenjo/RHICf-library.git
+   ````
 ### Development of the code 
 
