@@ -17,6 +17,10 @@
    git pull 
    ````
 1. Work your codes.   
+   If you create new files or have any modifications of the present files, please add as 
+   ````
+   git add "file name"
+   ```` 
    For check the status, use `git status`
 1. Commit your updates into your local repository 
    ````
