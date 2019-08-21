@@ -12,7 +12,19 @@
    git clone https://github.com/hmenjo/RHICf-library.git
    ````
 ### Development of the code 
-1. 
+1. Download the all updates from the remote repository into your local repository 
+   ````
+   git pull 
+   ````
+1. Commit your updates into your local repository 
+   ````
+   git commit -m "comments about your updates"
+   ````
+1. Upload your local repository to the remote repository 
+   ````
+   git push 
+   ````
+
 
 
 ### Useful git commands 
